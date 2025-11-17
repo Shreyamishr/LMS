@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Learnify - Choose Your Plan</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#2b6cee",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#101622",
+                    },
+                    fontFamily: {
+                        "display": ["Lexend", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings:
+            'FILL' 0,
+            'wght' 400,
+            'GRAD' 0,
+            'opsz' 20
+        }
+    </style>
+</head>
+<body class="font-display bg-background-light dark:bg-background-dark text-[#1F2937] dark:text-white/90">
+<div class="relative flex min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<!-- TopNavBar Component -->
+
+<!-- Include Navigation Bar -->
+<div id="navbar-placeholder"></div>
+
+<script>
+    // Load the navigation bar
+    fetch('navbar.html')
+        .then(response => response.text())
+        .then(data => {
+            document.getElementById('navbar-placeholder').innerHTML = data;
+        })
+        .catch(error => {
+            console.error('Error loading the navigation bar:', error);
+        });
+</script>
+
+<main class="flex flex-1 justify-center py-10 sm:py-16 px-4 sm:px-6 lg:px-8">
+<div class="layout-content-container flex flex-col max-w-4xl flex-1 gap-12">
+<!-- PageHeading Component -->
+<div class="flex flex-col items-center gap-3 text-center">
+<p class="text-[#1F2937] dark:text-white text-4xl sm:text-5xl font-black leading-tight tracking-[-0.033em]">Unlock Unlimited Learning</p>
+<p class="text-[#6B7280] dark:text-gray-400 text-base font-normal leading-normal max-w-xl">Get unlimited access to over 5,000 courses, expert-led projects, and professional certificates to advance your career.</p>
+</div>
+<!-- PricingCards Component -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="flex flex-1 flex-col gap-6 rounded-xl border border-solid border-gray-200 dark:border-gray-700 bg-white dark:bg-background-dark/50 p-6">
+<div class="flex flex-col gap-2">
+<h1 class="text-[#1F2937] dark:text-white text-lg font-bold leading-tight">Monthly</h1>
+<p class="flex items-baseline gap-1 text-[#1F2937] dark:text-white">
+<span class="text-5xl font-black leading-tight tracking-[-0.033em]">$29</span>
+<span class="text-[#6B7280] dark:text-gray-400 text-base font-medium leading-tight">/month</span>
+</p>
+</div>
+<button class="flex w-full cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-4 bg-gray-100 dark:bg-white/10 text-[#1F2937] dark:text-white text-base font-bold leading-normal tracking-[0.015em] hover:bg-gray-200 dark:hover:bg-white/20">
+<span class="truncate">Choose Plan</span>
+</button>
+<div class="flex flex-col gap-3 pt-2">
+<div class="flex gap-3 items-center text-[#1F2937] dark:text-white/90">
+<span class="material-symbols-outlined text-primary">check_circle</span>
+<span class="text-sm font-normal leading-normal">Unlimited course access</span>
+</div>
+<div class="flex gap-3 items-center text-[#1F2937] dark:text-white/90">
+<span class="material-symbols-outlined text-primary">check_circle</span>
+<span class="text-sm font-normal leading-normal">Professional certificates</span>
+</div>
+<div class="flex gap-3 items-center text-[#1F2937] dark:text-white/90">
+<span class="material-symbols-outlined text-primary">check_circle</span>
+<span class="text-sm font-normal leading-normal">Hands-on projects</span>
+</div>
+<div class="flex gap-3 items-center text-[#1F2937] dark:text-white/90">
+<span class="material-symbols-outlined text-primary">check_circle</span>
+<span class="text-sm font-normal leading-normal">Cancel anytime</span>
+</div>
+</div>
+</div>
+<div class="flex flex-1 flex-col gap-6 rounded-xl border-2 border-solid border-primary bg-white dark:bg-background-dark/50 p-6 relative">
+<div class="flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<h1 class="text-[#1F2937] dark:text-white text-lg font-bold leading-tight">Yearly</h1>
+<p class="text-white text-xs font-bold leading-normal tracking-[0.015em] rounded-full bg-[#ff9f43] px-3 py-1 text-center">Best Value</p>
+</div>
+<p class="flex items-baseline gap-1 text-[#1F2937] dark:text-white">
+<span class="text-5xl font-black leading-tight tracking-[-0.033em]">$299</span>
+<span class="text-[#6B7280] dark:text-gray-400 text-base font-medium leading-tight">/year</span>
+</p>
+</div>
+<button class="flex w-full cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-4 bg-primary text-white text-base font-bold leading-normal tracking-[0.015em] hover:bg-primary/90">
+<span class="truncate">Start Free Trial</span>
+</button>
+<div class="flex flex-col gap-3 pt-2">
+<div class="flex gap-3 items-center text-[#1F2937] dark:text-white/90">
+<span class="material-symbols-outlined text-primary">check_circle</span>
+<span class="text-sm font-normal leading-normal">Unlimited course access</span>
+</div>
+<div class="flex gap-3 items-center text-[#1F2937] dark:text-white/90">
+<span class="material-symbols-outlined text-primary">check_circle</span>
+<span class="text-sm font-normal leading-normal">Professional certificates</span>
+</div>
+<div class="flex gap-3 items-center text-[#1F2937] dark:text-white/90">
+<span class="material-symbols-outlined text-primary">check_circle</span>
+<span class="text-sm font-normal leading-normal">Hands-on projects</span>
+</div>
+<div class="flex gap-3 items-center text-[#1F2937] dark:text-white/90">
+<span class="material-symbols-outlined text-primary">check_circle</span>
+<span class="text-sm font-normal leading-normal">Cancel anytime</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Trust/Social Proof Section -->
+<div class="flex flex-col items-center gap-6 pt-8">
+<h4 class="text-[#6B7280] dark:text-gray-400 text-sm font-bold leading-normal tracking-[0.015em] text-center">Trusted by employees at top companies</h4>
+<div class="grid w-full max-w-2xl grid-cols-2 sm:grid-cols-5 gap-8 items-center justify-items-center">
+<img alt="Google logo" class="w-28" data-alt="Google logo" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB0hGBDRqPuZiRVnmOqcBx4PwuBjQ9ohd5eKxTagwq5tXRFvzI6A8rWhOm37m2Q1Jxl7k2PKWB4aAaJGOOyY8Y_PuncWQF6OUD3_6h90MFFpii6Nki-745kePszNa9oXWjPmu8UbWbJHdQgL-1PA0WxiA8Ishk9rfwCROHp0_jAw6n4fx2AVRrSrBh4zZEmGl9ebSrTqxfxpE-dJNf3DvPdmduciSd3QPYe2wkAIXUEg2inlx9dW3MWcSnFJixsM6W382NTksML_OY"/>
+<img alt="Microsoft logo" class="w-28" data-alt="Microsoft logo" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCOAyiTgbJ3jjCoJVARYyAYcmZGJoxMB0ve4HVxsMQL8UzveC6RECzPyecmOKyPG7g2L-7DwxuK4L7tYU0lsjzxwfPm9ymN0QIPQhMpZQTuBOOcxDnHyrn8i7pDbH0H5-ktKc_RCP2onHaNO9_xbnZ-_1N5q1Xw7QlU6ddxZgPS3TuXPPSPYKRj1SflYQb1wpjD9h5u7xp3fndjXjhw4ojrxZTK2Mm98YtLOjffuzYjrV-x12nY7rYL3zRwuzsdDoC7WW5l6aMByhw"/>
+<img alt="Spotify logo" class="w-24" data-alt="Spotify logo" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD42L2lkl_mPfi6NpmHdjrvgct_xxsl8x8i4jvaOR4b1F0pXVcYdbfDnrTg2tloRIbAhk_KDc2zGfvp99LbJCTADn9ogTLdZx7j0LebIfN4m8mBz1WPjDSpkF-jesNrXDSp9p1uIz3nX6eaekMBzEk3VWxT54Ykky_eMEBLT6srMeKSFSanrROXTYkiyR0T2UkGYkPjUt7NXAGOOhy8STx5iqw4TpDzjnr-Vg7sB-XxTZA1vni6Zie3yLMsBeNXVnhiUI0PKhs5Tvo"/>
+<img alt="Youtube logo" class="w-24" data-alt="Youtube logo" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAdhSXqdL1RTLdGhH23Du_7Litg0GiACSe45xp1WIV75FkILkpbJgeuaEvbiNfIc70mnV0o9IyaPs_lhjqcMnBg9gTT0DcsnysTjEBy3xNiP5GfWNvtcAiOyHmYRcweYA1nt4m1bCnSfJ65jVYksRksg769Wsc3e8wR7LGZ0_HQ2a4XSdohCDT5DmJmfXigzN7hId2s_oZ49xo8Nh9X9kGtsufghnP3fjXbfBUNim_6nraLHj-nbWOScEef-6SZRZ9FcjvA8J4xs6M"/>
+<img alt="Netflix logo" class="w-24" data-alt="Netflix logo" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBDcN9DHOMuWtoHfU2uHNwanS3_KRTj_xhwTb3lagi0FMEBgH7ySGbiZ0-7OSicvrCkXt8Jc5li8Ms9RY3qPPth3HEvXPPyTXKqsrRLHb_H6WA0DsqPliCcvR7FXdXg8K-gGs8DBcPRBU_2rdUOwNubYKAUi5GC5fpyykaB4_MEpvY-gojdSFa55g2pDlCi1nSXroLf5xNDNr_HWy1E90dODZdpVjNdazM5_nMlIrb6SYfI_6iLRgyxe149WQK2DUkEVtYSfwQVDIY"/>
+</div>
+</div>
+<!-- FAQ Section -->
+<div class="flex flex-col gap-6 pt-12" id="faq-section">
+<div class="flex flex-col items-center gap-2 text-center">
+<h2 class="text-3xl font-bold text-[#1F2937] dark:text-white">Frequently Asked Questions</h2>
+<p class="text-[#6B7280] dark:text-gray-400">Find answers to common questions about Learnify subscriptions.</p>
+</div>
+<div class="space-y-4 max-w-3xl mx-auto w-full">
+<details class="group rounded-lg bg-white dark:bg-background-dark/50 p-6 border dark:border-gray-700" open="">
+<summary class="flex cursor-pointer list-none items-center justify-between text-base font-medium text-[#1F2937] dark:text-white">
+                                    Can I cancel my subscription?
+                                    <span class="transition group-open:rotate-180">
+<span class="material-symbols-outlined">expand_more</span>
+</span>
+</summary>
+<p class="group-open:mt-4 text-[#6B7280] dark:text-gray-400 text-sm">
+                                    Yes, you can cancel your subscription at any time. Your access will continue until the end of your current billing period, and you won't be charged again.
+                                </p>
+</details>
+<details class="group rounded-lg bg-white dark:bg-background-dark/50 p-6 border dark:border-gray-700">
+<summary class="flex cursor-pointer list-none items-center justify-between text-base font-medium text-[#1F2937] dark:text-white">
+                                    What is included in the subscription?
+                                    <span class="transition group-open:rotate-180">
+<span class="material-symbols-outlined">expand_more</span>
+</span>
+</summary>
+<p class="group-open:mt-4 text-[#6B7280] dark:text-gray-400 text-sm">
+                                    Your subscription gives you unlimited access to our entire library of over 5,000 courses, hands-on projects, and professional certificate programs led by industry experts.
+                                </p>
+</details>
+<details class="group rounded-lg bg-white dark:bg-background-dark/50 p-6 border dark:border-gray-700">
+<summary class="flex cursor-pointer list-none items-center justify-between text-base font-medium text-[#1F2937] dark:text-white">
+                                    Is there a free trial?
+                                    <span class="transition group-open:rotate-180">
+<span class="material-symbols-outlined">expand_more</span>
+</span>
+</summary>
+<p class="group-open:mt-4 text-[#6B7280] dark:text-gray-400 text-sm">
+                                    Absolutely! The yearly plan comes with a 7-day free trial, giving you full access to all features. You can explore our content and decide if it's the right fit for you before making a commitment.
+                                </p>
+</details>
+<details class="group rounded-lg bg-white dark:bg-background-dark/50 p-6 border dark:border-gray-700">
+<summary class="flex cursor-pointer list-none items-center justify-between text-base font-medium text-[#1F2937] dark:text-white">
+                                    Can I switch between monthly and yearly plans?
+                                    <span class="transition group-open:rotate-180">
+<span class="material-symbols-outlined">expand_more</span>
+</span>
+</summary>
+<p class="group-open:mt-4 text-[#6B7280] dark:text-gray-400 text-sm">
+                                    Yes, you can upgrade from a monthly to a yearly plan at any time through your account settings. The change will take effect immediately, and you'll be charged a prorated amount.
+                                </p>
+</details>
+</div>
+</div>
+</div>
+</main>
+</div>
+</div>
+</body></html>

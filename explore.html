@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Explore Courses - Learnify</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#2b6cee",
+            "background-light": "#f6f6f8",
+            "background-dark": "#101622",
+          },
+          fontFamily: {
+            "display": ["Lexend", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings:
+        'FILL' 0,
+        'wght' 400,
+        'GRAD' 0,
+        'opsz' 24
+    }
+  </style>
+</head>
+<body class="font-display bg-background-light dark:bg-background-dark text-slate-800 dark:text-slate-200">
+<div class="relative flex min-h-screen w-full flex-col">
+<!-- TopNavBar -->
+
+<!-- Include Navigation Bar -->
+<div id="navbar-placeholder"></div>
+
+<script>
+    // Load the navigation bar
+    fetch('navbar.html')
+        .then(response => response.text())
+        .then(data => {
+            document.getElementById('navbar-placeholder').innerHTML = data;
+        })
+        .catch(error => {
+            console.error('Error loading the navigation bar:', error);
+        });
+</script>
+
+<main class="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+<!-- Page Heading and Search -->
+<div class="flex flex-col gap-6 mb-8">
+<div class="flex flex-wrap justify-between items-center gap-4">
+<div class="flex flex-col gap-1">
+<h1 class="text-slate-900 dark:text-white text-4xl font-black tracking-tighter">Explore All Courses</h1>
+<p class="text-slate-500 dark:text-slate-400 text-base font-normal">Find your next learning adventure</p>
+</div>
+</div>
+<div class="relative w-full">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-slate-400 dark:text-slate-500">search</span>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-xl text-slate-900 dark:text-white focus:outline-0 focus:ring-2 focus:ring-primary/50 border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/50 h-14 placeholder:text-slate-400 dark:placeholder:text-slate-500 pl-12 pr-4 text-base font-normal" placeholder="Search for courses, skills, or subjects" value=""/>
+</div>
+</div>
+<!-- Featured Courses Carousel -->
+<div class="mb-10">
+<h3 class="text-2xl font-bold text-slate-900 dark:text-white mb-4 tracking-tight">Featured Courses</h3>
+<div class="flex overflow-x-auto pb-4 -mx-4 px-4 gap-4 [-ms-scrollbar-style:none] [scrollbar-width:none] [&amp;::-webkit-scrollbar]:hidden">
+<div class="flex flex-col gap-3 rounded-xl bg-white dark:bg-slate-900/50 shadow-sm border border-slate-200/80 dark:border-slate-800/80 min-w-72 flex-shrink-0">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-t-xl" data-alt="Abstract gradient for a Python course" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBn5piZz9YiCf36EtZj-b2voa_NtlPq90p5ErmdTkl4x5XJZ2ZwmRhsPD_dX6wgTy9RuHCxwJtu5_4vr-EkXBvyFoZ5cpY0GLC-jK1VKyO-nnfmkonONXVASSQCq3atLB2kpoYXSJ330hvAfQNnk7NQhrxm77ORdwPWeTghx60XvrTIbEZviUHdgQEPfNoitrP1MQuM6gCfqqdc8jl7UQQpAfWUEM68IlvACPO5K-OCxbFX4BtfHep1vPpqqlTszloSoePTN2KA_D0");'></div>
+<div class="flex flex-col flex-1 justify-between p-4 pt-0 gap-3">
+<div>
+<p class="text-slate-900 dark:text-white text-base font-bold leading-normal">Advanced Python for Data Science</p>
+<p class="text-slate-500 dark:text-slate-400 text-sm font-normal">Take your Python skills to the next level.</p>
+</div>
+<button class="flex w-full cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold leading-normal tracking-wide hover:bg-primary/90 transition-colors">
+<span class="truncate">View Course</span>
+</button>
+</div>
+</div>
+<div class="flex flex-col gap-3 rounded-xl bg-white dark:bg-slate-900/50 shadow-sm border border-slate-200/80 dark:border-slate-800/80 min-w-72 flex-shrink-0">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-t-xl" data-alt="Desk with wireframing tools for a UX course" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBtTbp4qnOvjQ352RJyWg3W47hZl7HiulKGJp8mpdcOcvYI9EmVIsObuz-dUNWAsuhEeqMjoUVwTbptpYSTVmBDpl-sSy6vOA8oqPQOzrJJrth54YHh-mRPDZ_ZpIDd2L65YmvdTIwjoRvwJCs09eZ5kBlrDyRIfmxR5lz_9AMQS1JJI6a-yedC9wZ1Azo-_70K6cWLA0pxSZ9A5EQHz_DSX11OkHJWjL0Vm5V0F6-wipK6IYjr3Q479jRWZ7WdEgaE1VDp7MGnBRE");'></div>
+<div class="flex flex-col flex-1 justify-between p-4 pt-0 gap-3">
+<div>
+<p class="text-slate-900 dark:text-white text-base font-bold leading-normal">UX Design: From Wireframe to Prototype</p>
+<p class="text-slate-500 dark:text-slate-400 text-sm font-normal">Learn the fundamentals of user experience.</p>
+</div>
+<button class="flex w-full cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold leading-normal tracking-wide hover:bg-primary/90 transition-colors">
+<span class="truncate">View Course</span>
+</button>
+</div>
+</div>
+<div class="flex flex-col gap-3 rounded-xl bg-white dark:bg-slate-900/50 shadow-sm border border-slate-200/80 dark:border-slate-800/80 min-w-72 flex-shrink-0">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-t-xl" data-alt="Stock market charts on a screen for a finance course" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB86itWt6brbyzyXrNOMMCI4_p0uU4S4T2YXNf1ep2HHAfyMYzgYfasHmuj7CX9mE-6nC4TZu8-N0eyjyNF_tnZtatKK3Rph4jduy2PFkYqo6tJjTJYElKSgb6Jwtc_g_5ifvT8GGEPdJ1TmkDLpU33fNa37d47p2jyGrkdSaYwUliVLII1FIjk0LZx38wzWNsYsDu0Vlt9jCqK_WHiUpLkjqH-_VGmcATiEt0PZfZjXKUn8fVpMZn4NZuruSbcfhrd5gPlFC2yx8E");'></div>
+<div class="flex flex-col flex-1 justify-between p-4 pt-0 gap-3">
+<div>
+<p class="text-slate-900 dark:text-white text-base font-bold leading-normal">Financial Modeling and Valuation</p>
+<p class="text-slate-500 dark:text-slate-400 text-sm font-normal">Master financial modeling in Excel.</p>
+</div>
+<button class="flex w-full cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold leading-normal tracking-wide hover:bg-primary/90 transition-colors">
+<span class="truncate">View Course</span>
+</button>
+</div>
+</div>
+<div class="flex flex-col gap-3 rounded-xl bg-white dark:bg-slate-900/50 shadow-sm border border-slate-200/80 dark:border-slate-800/80 min-w-72 flex-shrink-0">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-t-xl" data-alt="Marketing funnel diagram for a digital marketing course" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB0wPeHdAoCsVeYgof9lODNqBwjX1xF5tm3yoF3xK4jIpu4ZdUn8bih1XrN_1aeqPDoI6J9S5ZLu9KLKrqdPUDJ67DFR640Hg0_8dTV57CuPqNaELAvvHsffaU2AV73Eg8yG71cqx4-CV3gEwyuQIq5fCgouDZLvPtFg2Y78ARmeZ2sf2qkxfe2oDyvo2mK6UFzBq9VG6jkUxuxU0ZH0uiDV6Yvyh1V5tUveTzUqeqPueQVBWOABJm_Snd9hhkwMdh6BfY4B0uOpPM");'></div>
+<div class="flex flex-col flex-1 justify-between p-4 pt-0 gap-3">
+<div>
+<p class="text-slate-900 dark:text-white text-base font-bold leading-normal">The Complete Digital Marketing Course</p>
+<p class="text-slate-500 dark:text-slate-400 text-sm font-normal">Grow your business with proven strategies.</p>
+</div>
+<button class="flex w-full cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold leading-normal tracking-wide hover:bg-primary/90 transition-colors">
+<span class="truncate">View Course</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-1 gap-8 lg:grid-cols-4">
+<!-- Filter Sidebar -->
+<aside class="col-span-1">
+<h3 class="text-xl font-bold text-slate-900 dark:text-white mb-4">Filters</h3>
+<div class="flex flex-col space-y-2">
+<details class="flex flex-col border-b border-slate-200 dark:border-slate-800 pb-2 group" open="">
+<summary class="flex cursor-pointer list-none items-center justify-between gap-4 py-2">
+<p class="text-slate-900 dark:text-white text-base font-semibold">Subject</p>
+<span class="material-symbols-outlined text-slate-500 group-open:rotate-180 transition-transform">expand_more</span>
+</summary>
+<div class="flex flex-col space-y-2 pt-2">
+<label class="flex items-center gap-2"><input class="form-checkbox rounded text-primary focus:ring-primary/50" type="checkbox"/><span>Data Science</span></label>
+<label class="flex items-center gap-2"><input class="form-checkbox rounded text-primary focus:ring-primary/50" type="checkbox"/><span>Business</span></label>
+<label class="flex items-center gap-2"><input checked="" class="form-checkbox rounded text-primary focus:ring-primary/50" type="checkbox"/><span>Design</span></label>
+<label class="flex items-center gap-2"><input class="form-checkbox rounded text-primary focus:ring-primary/50" type="checkbox"/><span>Marketing</span></label>
+</div>
+</details>
+<details class="flex flex-col border-b border-slate-200 dark:border-slate-800 pb-2 group" open="">
+<summary class="flex cursor-pointer list-none items-center justify-between gap-4 py-2">
+<p class="text-slate-900 dark:text-white text-base font-semibold">Skill Level</p>
+<span class="material-symbols-outlined text-slate-500 group-open:rotate-180 transition-transform">expand_more</span>
+</summary>
+<div class="flex flex-col space-y-2 pt-2">
+<label class="flex items-center gap-2"><input class="form-checkbox rounded text-primary focus:ring-primary/50" type="checkbox"/><span>Beginner</span></label>
+<label class="flex items-center gap-2"><input class="form-checkbox rounded text-primary focus:ring-primary/50" type="checkbox"/><span>Intermediate</span></label>
+<label class="flex items-center gap-2"><input class="form-checkbox rounded text-primary focus:ring-primary/50" type="checkbox"/><span>Advanced</span></label>
+</div>
+</details>
+<details class="flex flex-col border-b border-slate-200 dark:border-slate-800 pb-2 group">
+<summary class="flex cursor-pointer list-none items-center justify-between gap-4 py-2">
+<p class="text-slate-900 dark:text-white text-base font-semibold">Language</p>
+<span class="material-symbols-outlined text-slate-500 group-open:rotate-180 transition-transform">expand_more</span>
+</summary>
+<div class="flex flex-col space-y-2 pt-2">
+<label class="flex items-center gap-2"><input class="form-checkbox rounded text-primary focus:ring-primary/50" type="checkbox"/><span>English</span></label>
+<label class="flex items-center gap-2"><input class="form-checkbox rounded text-primary focus:ring-primary/50" type="checkbox"/><span>Spanish</span></label>
+<label class="flex items-center gap-2"><input class="form-checkbox rounded text-primary focus:ring-primary/50" type="checkbox"/><span>French</span></label>
+</div>
+</details>
+<details class="flex flex-col border-b border-slate-200 dark:border-slate-800 pb-2 group">
+<summary class="flex cursor-pointer list-none items-center justify-between gap-4 py-2">
+<p class="text-slate-900 dark:text-white text-base font-semibold">Rating</p>
+<span class="material-symbols-outlined text-slate-500 group-open:rotate-180 transition-transform">expand_more</span>
+</summary>
+<div class="flex flex-col space-y-3 pt-4">
+<input class="w-full h-2 bg-slate-200 dark:bg-slate-700 rounded-lg appearance-none cursor-pointer [&amp;::-webkit-slider-thumb]:bg-primary [&amp;::-moz-range-thumb]:bg-primary" max="5" min="1" step="0.5" type="range" value="4.5"/>
+<div class="flex justify-between text-xs text-slate-500 dark:text-slate-400">
+<span>1+</span>
+<span>2+</span>
+<span>3+</span>
+<span>4+</span>
+<span>5</span>
+</div>
+</div>
+</details>
+</div>
+</aside>
+<!-- Course Grid -->
+<div class="col-span-1 lg:col-span-3">
+<div class="flex flex-wrap items-center justify-between gap-4 mb-6">
+<p class="text-sm text-slate-500 dark:text-slate-400">Showing 12 results</p>
+<div class="flex items-center gap-2">
+<label class="text-sm font-medium" for="sort">Sort by:</label>
+<select class="form-select rounded-lg border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-sm focus:ring-primary/50 focus:border-primary/50" id="sort">
+<option>Most Popular</option>
+<option>Newest</option>
+<option>Highest Rated</option>
+</select>
+</div>
+</div>
+<div class="grid grid-cols-1 gap-6 sm:grid-cols-2 xl:grid-cols-3">
+<!-- Course Card 1 -->
+<div class="flex flex-col rounded-xl bg-white dark:bg-slate-900/50 shadow-sm border border-slate-200/80 dark:border-slate-800/80 group overflow-hidden">
+<div class="relative">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover" data-alt="Abstract image for a modern web design course" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDFiRAR40IEFEgcizIYEcqeUloF_2vOEKHWCZo9mENzFC6lC_bcYHeUVzrZmwrniJr4ZKe9VbKpZ0ufQrr6hjr-NbqLI9XI8hVGC3FO2kceaPn-3531JsDxZzTYhPXuFnAuUohbkfz6oz9waMGrZfw_8uLhrao48hZFO0xXBngXXj1RBlmhV7CVa4EQF_zBIIDMWnTDZQYPzwRYwJ5hmEN0Bl1NZvzDvjdKTgYNswm9PNfHtBdDMlfXaGQieW-LPYv77uoi5rlcYm8");'></div>
+<div class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<button class="bg-white text-slate-800 font-bold py-2 px-4 rounded-lg text-sm">Quick View</button>
+</div>
+</div>
+<div class="flex flex-col flex-1 p-4 gap-2">
+<h4 class="font-bold text-slate-900 dark:text-white leading-tight">Modern Web Design</h4>
+<p class="text-sm text-slate-500 dark:text-slate-400">Angela Yu</p>
+<div class="flex items-center gap-1.5 mt-1">
+<span class="font-bold text-amber-500 text-sm">4.7</span>
+<div class="flex text-amber-500">
+<span class="material-symbols-outlined !text-base">star</span>
+<span class="material-symbols-outlined !text-base">star</span>
+<span class="material-symbols-outlined !text-base">star</span>
+<span class="material-symbols-outlined !text-base">star</span>
+<span class="material-symbols-outlined !text-base">star_half</span>
+</div>
+<span class="text-xs text-slate-400 dark:text-slate-500">(1,245)</span>
+</div>
+<div class="flex items-center gap-2 text-xs mt-auto pt-2 text-slate-500 dark:text-slate-400">
+<span class="bg-primary/10 text-primary dark:bg-primary/20 dark:text-primary/90 px-2 py-0.5 rounded-full font-medium">Intermediate</span>
+<span class="bg-slate-100 dark:bg-slate-800 px-2 py-0.5 rounded-full">8-10 hours</span>
+</div>
+</div>
+</div>
+<!-- Repeat Course Card as needed -->
+<div class="flex flex-col rounded-xl bg-white dark:bg-slate-900/50 shadow-sm border border-slate-200/80 dark:border-slate-800/80 group overflow-hidden">
+<div class="relative">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover" data-alt="A person drawing sketches on a tablet" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBamBlUBc8uv-YpEydcYFzHMKygk1HiL4HXqvx_yVMGjrQsbMZBFAFGUHAz5NCysPO6IrKuMqI4sAEILXKJnBaSX7Mm0O7Y7TxUi9QIkqmiLpbNZy5boDBjtXIpyVibjDK7LpvxzcTBbU7MSwIJLltne76raG3AdaGPalnG3w2WJgBZZ_lUFKuVm-qHH2VevzAPzKuYide5wDonvwky4IZJkr27-Ccuy8yJUNRt1gGiT8QtUatIn2mnkiyP50bGfDY_vFQWI5nHgbs");'></div>
+<div class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<button class="bg-white text-slate-800 font-bold py-2 px-4 rounded-lg text-sm">Quick View</button>
+</div>
+</div>
+<div class="flex flex-col flex-1 p-4 gap-2">
+<h4 class="font-bold text-slate-900 dark:text-white leading-tight">UI/UX Design Fundamentals</h4>
+<p class="text-sm text-slate-500 dark:text-slate-400">Joe Natoli</p>
+<div class="flex items-center gap-1.5 mt-1">
+<span class="font-bold text-amber-500 text-sm">4.9</span>
+<div class="flex text-amber-500">
+<span class="material-symbols-outlined !text-base">star</span>
+<span class="material-symbols-outlined !text-base">star</span>
+<span class="material-symbols-outlined !text-base">star</span>
+<span class="material-symbols-outlined !text-base">star</span>
+<span class="material-symbols-outlined !text-base">star</span>
+</div>
+<span class="text-xs text-slate-400 dark:text-slate-500">(5,890)</span>
+</div>
+<div class="flex items-center gap-2 text-xs mt-auto pt-2 text-slate-500 dark:text-slate-400">
+<span class="bg-primary/10 text-primary dark:bg-primary/20 dark:text-primary/90 px-2 py-0.5 rounded-full font-medium">Beginner</span>
+<span class="bg-slate-100 dark:bg-slate-800 px-2 py-0.5 rounded-full">4-6 hours</span>
+</div>
+</div>
+</div>
+<div class="flex flex-col rounded-xl bg-white dark:bg-slate-900/50 shadow-sm border border-slate-200/80 dark:border-slate-800/80 group overflow-hidden">
+<div class="relative">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover" data-alt="A graphic design poster with typography" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC7yTIvTFwPs0FeSxLB9WXlX6474mNshwt3LRqUQecwndMZdcqiGEQBO_yI9y1iJ84k5DWBQKOQGW5uxhrV0B5ZbHmeBsMdKXWqVww1I7vCDUM4HvMmDXbw2FSDygGtCrhm5WxndinOj14v6Ovmn1-yQ0Z5v4HXgPhWldUAZfGiFCK5nwGB6STslhRMeHjwtgEdnq_u16ZOJ7glXflka4QCQxKBnXVMfebqVsTaqk8vbwbir3_7f3BGZwsCdpI9bLYCdFGXJPBd9tA");'></div>
+<div class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<button class="bg-white text-slate-800 font-bold py-2 px-4 rounded-lg text-sm">Quick View</button>
+</div>
+</div>
+<div class="flex flex-col flex-1 p-4 gap-2">
+<h4 class="font-bold text-slate-900 dark:text-white leading-tight">Graphic Design Masterclass</h4>
+<p class="text-sm text-slate-500 dark:text-slate-400">Lindsay Marsh</p>
+<div class="flex items-center gap-1.5 mt-1">
+<span class="font-bold text-amber-500 text-sm">4.8</span>
+<div class="flex text-amber-500">
+<span class="material-symbols-outlined !text-base">star</span>
+<span class="material-symbols-outlined !text-base">star</span>
+<span class="material-symbols-outlined !text-base">star</span>
+<span class="material-symbols-outlined !text-base">star</span>
+<span class="material-symbols-outlined !text-base">star_half</span>
+</div>
+<span class="text-xs text-slate-400 dark:text-slate-500">(3,112)</span>
+</div>
+<div class="flex items-center gap-2 text-xs mt-auto pt-2 text-slate-500 dark:text-slate-400">
+<span class="bg-primary/10 text-primary dark:bg-primary/20 dark:text-primary/90 px-2 py-0.5 rounded-full font-medium">Beginner</span>
+<span class="bg-slate-100 dark:bg-slate-800 px-2 py-0.5 rounded-full">10-12 hours</span>
+</div>
+</div>
+</div>
+<!-- Empty state example -->
+<!-- 
+            <div class="sm:col-span-2 xl:col-span-3 flex flex-col items-center justify-center text-center p-12 bg-slate-100 dark:bg-slate-900/50 rounded-xl">
+                <span class="material-symbols-outlined text-6xl text-slate-400 dark:text-slate-600 mb-4">search_off</span>
+                <h4 class="text-xl font-bold text-slate-800 dark:text-slate-200">No Courses Found</h4>
+                <p class="text-slate-500 dark:text-slate-400 mt-1">Try adjusting your search or filters to find what you're looking for.</p>
+                <button class="mt-4 flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold leading-normal tracking-wide hover:bg-primary/90 transition-colors">
+                  <span class="truncate">Clear Filters</span>
+                </button>
+            </div>
+            -->
+</div>
+<!-- Pagination -->
+<div class="flex justify-center mt-10">
+<nav class="flex items-center gap-1">
+<button class="flex items-center justify-center size-9 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 disabled:opacity-50" disabled="">
+<span class="material-symbols-outlined">chevron_left</span>
+</button>
+<button class="flex items-center justify-center size-9 rounded-lg bg-primary text-white font-bold text-sm">1</button>
+<button class="flex items-center justify-center size-9 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 font-bold text-sm">2</button>
+<button class="flex items-center justify-center size-9 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 font-bold text-sm">3</button>
+<span class="px-2">...</span>
+<button class="flex items-center justify-center size-9 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 font-bold text-sm">8</button>
+<button class="flex items-center justify-center size-9 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800">
+<span class="material-symbols-outlined">chevron_right</span>
+</button>
+</nav>
+</div>
+</div>
+</div>
+</main>
+</div>
+</body></html>

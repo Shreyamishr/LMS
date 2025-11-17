@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>E-Learning Dashboard</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#2b6cee",
+            "background-light": "#f6f6f8",
+            "background-dark": "#101622",
+          },
+          fontFamily: {
+            "display": ["Lexend", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings:
+        'FILL' 0,
+        'wght' 400,
+        'GRAD' 0,
+        'opsz' 24
+    }
+  </style>
+</head>
+<body class="font-display bg-background-light dark:bg-background-dark">
+<div class="relative flex min-h-screen w-full">
+<!-- SideNavBar -->
+<aside class="flex h-screen w-64 flex-col border-r border-slate-200 bg-white p-4 dark:border-slate-800 dark:bg-slate-900/50 sticky top-0">
+<div class="flex items-center gap-3 px-3 text-slate-900 dark:text-white">
+<span class="material-symbols-outlined text-3xl text-primary">school</span>
+<h2 class="text-lg font-bold">LearnPlatform</h2>
+</div>
+<div class="flex h-full flex-col justify-between mt-8">
+<div class="flex flex-col gap-2">
+<a class="flex items-center gap-3 rounded-lg bg-primary/10 px-3 py-2 text-primary" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<p class="text-sm font-medium">Dashboard</p>
+</a>
+<a class="flex items-center gap-3 rounded-lg px-3 py-2 text-slate-600 hover:bg-slate-100 dark:text-slate-400 dark:hover:bg-slate-800" href="#">
+<span class="material-symbols-outlined">import_contacts</span>
+<p class="text-sm font-medium">Course Catalog</p>
+</a>
+<a class="flex items-center gap-3 rounded-lg px-3 py-2 text-slate-600 hover:bg-slate-100 dark:text-slate-400 dark:hover:bg-slate-800" href="#">
+<span class="material-symbols-outlined">workspace_premium</span>
+<p class="text-sm font-medium">Certificates</p>
+</a>
+<a class="flex items-center gap-3 rounded-lg px-3 py-2 text-slate-600 hover:bg-slate-100 dark:text-slate-400 dark:hover:bg-slate-800" href="#">
+<span class="material-symbols-outlined">account_circle</span>
+<p class="text-sm font-medium">My Account</p>
+</a>
+<a class="flex items-center gap-3 rounded-lg px-3 py-2 text-slate-600 hover:bg-slate-100 dark:text-slate-400 dark:hover:bg-slate-800" href="#">
+<span class="material-symbols-outlined">help_outline</span>
+<p class="text-sm font-medium">Help</p>
+</a>
+</div>
+<div class="flex flex-col gap-1 border-t border-slate-200 pt-2 dark:border-slate-800">
+<a class="flex items-center gap-3 rounded-lg px-3 py-2 text-slate-600 hover:bg-slate-100 dark:text-slate-400 dark:hover:bg-slate-800" href="#">
+<span class="material-symbols-outlined">settings</span>
+<p class="text-sm font-medium">Settings</p>
+</a>
+<a class="flex items-center gap-3 rounded-lg px-3 py-2 text-slate-600 hover:bg-slate-100 dark:text-slate-400 dark:hover:bg-slate-800" href="#">
+<span class="material-symbols-outlined">logout</span>
+<p class="text-sm font-medium">Logout</p>
+</a>
+</div>
+</div>
+</aside>
+<!-- Main Content -->
+<main class="flex-1">
+<!-- TopNavBar -->
+
+<!-- Include Navigation Bar -->
+<div id="navbar-placeholder"></div>
+
+<script>
+    // Load the navigation bar
+    fetch('navbar.html')
+        .then(response => response.text())
+        .then(data => {
+            document.getElementById('navbar-placeholder').innerHTML = data;
+        })
+        .catch(error => {
+            console.error('Error loading the navigation bar:', error);
+        });
+</script>
+
+<!-- Page Content -->
+<div class="p-8">
+<!-- PageHeading -->
+<div class="flex flex-wrap justify-between gap-3">
+<div class="flex min-w-72 flex-col gap-2">
+<h1 class="text-slate-900 dark:text-white text-3xl font-bold leading-tight tracking-tight">Welcome back, Alex!</h1>
+<p class="text-slate-500 dark:text-slate-400 text-base font-normal leading-normal">You have 3 courses in progress.</p>
+</div>
+</div>
+<!-- SectionHeader & Filters -->
+<div class="mt-8 flex flex-wrap items-center justify-between gap-4">
+<h2 class="text-slate-900 dark:text-white text-xl font-bold leading-tight">My Learning</h2>
+<!-- Chips -->
+<div class="flex gap-2">
+<button class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-primary px-4 text-white">
+<p class="text-sm font-medium leading-normal">All</p>
+</button>
+<button class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-white px-4 hover:bg-slate-100 dark:bg-slate-800 dark:hover:bg-slate-700">
+<p class="text-slate-600 dark:text-slate-300 text-sm font-medium leading-normal">In Progress</p>
+</button>
+<button class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-white px-4 hover:bg-slate-100 dark:bg-slate-800 dark:hover:bg-slate-700">
+<p class="text-slate-600 dark:text-slate-300 text-sm font-medium leading-normal">Completed</p>
+</button>
+</div>
+</div>
+<!-- Course Cards Grid -->
+<div class="mt-6 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
+<!-- Course Card 1 -->
+<div class="flex flex-col overflow-hidden rounded-xl border border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-900">
+<div class="aspect-video w-full bg-cover bg-center" data-alt="Team working on a project in a modern office." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBD_vRrhjRw1hcukoxrF55JiBd7YtzCmtnSjzUdmHmEj_qz1qcka1G0u6TxaAG-L6faaWdsHYIMVMwhO1TcUxYWQxzjKp19TbzBLKN3aaMBeLDAU9gyD85CX3mGEomjSf7qkrTY5cCw7CkylGE_fs9y3ikktFySJj_4ePeDyG_htjYhB0iN5GfeqyBZQG3-sd3QP3ukC0tIgQvKIZXmcxIsdXlOBB9o17Z48t5iiGlVHjYcRdABYV1ULjTEsk2PZQgd8avQi6d2AKI')"></div>
+<div class="flex flex-1 flex-col p-5">
+<div class="flex-1">
+<p class="text-sm text-slate-500 dark:text-slate-400">Dr. Angela Yu</p>
+<h3 class="mt-1 text-lg font-semibold text-slate-900 dark:text-white">Advanced Web Development Bootcamp</h3>
+<div class="mt-4">
+<div class="flex justify-between text-sm text-slate-500 dark:text-slate-400">
+<span>Progress</span>
+<span>75%</span>
+</div>
+<div class="mt-1 h-2 w-full rounded-full bg-slate-200 dark:bg-slate-700">
+<div class="h-2 rounded-full bg-primary" style="width: 75%;"></div>
+</div>
+</div>
+</div>
+<button class="mt-6 flex w-full items-center justify-center rounded-lg bg-primary py-2.5 text-sm font-semibold text-white hover:bg-primary/90">Continue Learning</button>
+</div>
+</div>
+<!-- Course Card 2 -->
+<div class="flex flex-col overflow-hidden rounded-xl border border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-900">
+<div class="aspect-video w-full bg-cover bg-center" data-alt="Laptop screen showing data visualization charts and graphs." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuD9ZOo--Os6F_oZ6Cj1zsrtXIGWZvRBoYb9wvDbOU8jFwE-jxvKEtlORnpb88CQl1-gYQlph1jGURNH8ivvZ1rE5NGPCfeWPDPiupnJTWhA2qYvOw6UcW1odVZjdh8imFxzj4nnp9OtH8RnKQwA4Hjsw_17zV_an2IkObRcPKwyzvfFXRC4l-v4heO9pv308oZH1_lwjTtLPqNN43tOBSyOI6-s3Knv15aos29dD_FiHQzbc9fnlDSD2LTN_REjERUWoQfUQvEiuH4')"></div>
+<div class="flex flex-1 flex-col p-5">
+<div class="flex-1">
+<p class="text-sm text-slate-500 dark:text-slate-400">Kirill Eremenko</p>
+<h3 class="mt-1 text-lg font-semibold text-slate-900 dark:text-white">Data Science &amp; Machine Learning</h3>
+<div class="mt-4">
+<div class="flex justify-between text-sm text-slate-500 dark:text-slate-400">
+<span>Progress</span>
+<span>32%</span>
+</div>
+<div class="mt-1 h-2 w-full rounded-full bg-slate-200 dark:bg-slate-700">
+<div class="h-2 rounded-full bg-primary" style="width: 32%;"></div>
+</div>
+</div>
+</div>
+<button class="mt-6 flex w-full items-center justify-center rounded-lg bg-primary py-2.5 text-sm font-semibold text-white hover:bg-primary/90">Continue Learning</button>
+</div>
+</div>
+<!-- Course Card 3 -->
+<div class="flex flex-col overflow-hidden rounded-xl border border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-900">
+<div class="aspect-video w-full bg-cover bg-center" data-alt="Logos of various social media applications on a purple background." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDwr6f7sL9aJ-ZpMCRQnNdPxlobRkk0yA6GW4DcRMJRXrFtmdLIBKznTm3A-1CDBCEcbL6Lluh5LmMbTA1rqRuJhNjThbZaCjIbWsZY-io_rMLBJfpY07ERD3fWElFDDVRGQcSzpl4X3gJqSgqxBIBat-RQ8gVLaIteHQuUaIuUEhhJ-ImqcO6h93p-dOQ198HHhO9OWMgRwYFCBmssQrZtXkJF6vSwXtl77lGKIj3i1g2V8QzMyQ_5NqNXmaBT4KAqADVoRazb7gc')"></div>
+<div class="flex flex-1 flex-col p-5">
+<div class="flex-1">
+<p class="text-sm text-slate-500 dark:text-slate-400">Rob Percival</p>
+<h3 class="mt-1 text-lg font-semibold text-slate-900 dark:text-white">The Complete Digital Marketing Course</h3>
+<div class="mt-4">
+<div class="flex justify-between text-sm text-slate-500 dark:text-slate-400">
+<span>Progress</span>
+<span>0%</span>
+</div>
+<div class="mt-1 h-2 w-full rounded-full bg-slate-200 dark:bg-slate-700">
+<div class="h-2 rounded-full bg-primary" style="width: 0%;"></div>
+</div>
+</div>
+</div>
+<button class="mt-6 flex w-full items-center justify-center rounded-lg bg-primary/20 py-2.5 text-sm font-semibold text-primary hover:bg-primary/30">Start Course</button>
+</div>
+</div>
+</div>
+<!-- My Certificates Section -->
+<div class="mt-12">
+<h2 class="text-slate-900 dark:text-white text-xl font-bold leading-tight">Completed Courses &amp; Certificates</h2>
+<div class="mt-6 flex flex-col gap-4">
+<!-- Certificate Item 1 -->
+<div class="flex flex-wrap items-center justify-between gap-4 rounded-xl border border-slate-200 bg-white p-4 dark:border-slate-800 dark:bg-slate-900">
+<div class="flex items-center gap-4">
+<div class="flex h-12 w-12 items-center justify-center rounded-lg bg-teal-500/10 text-teal-500">
+<span class="material-symbols-outlined">workspace_premium</span>
+</div>
+<div>
+<p class="font-semibold text-slate-800 dark:text-slate-200">UI/UX Design Fundamentals</p>
+<p class="text-sm text-slate-500 dark:text-slate-400">Completed on: 15 Oct 2023</p>
+</div>
+</div>
+<button class="flex items-center justify-center gap-2 rounded-lg bg-slate-100 px-4 py-2.5 text-sm font-semibold text-slate-700 hover:bg-slate-200 dark:bg-slate-800 dark:text-slate-300 dark:hover:bg-slate-700">
+<span class="material-symbols-outlined text-base">download</span>
+                Download Certificate
+              </button>
+</div>
+<!-- Certificate Item 2 -->
+<div class="flex flex-wrap items-center justify-between gap-4 rounded-xl border border-slate-200 bg-white p-4 dark:border-slate-800 dark:bg-slate-900">
+<div class="flex items-center gap-4">
+<div class="flex h-12 w-12 items-center justify-center rounded-lg bg-teal-500/10 text-teal-500">
+<span class="material-symbols-outlined">workspace_premium</span>
+</div>
+<div>
+<p class="font-semibold text-slate-800 dark:text-slate-200">Introduction to Python Programming</p>
+<p class="text-sm text-slate-500 dark:text-slate-400">Completed on: 22 Aug 2023</p>
+</div>
+</div>
+<button class="flex items-center justify-center gap-2 rounded-lg bg-slate-100 px-4 py-2.5 text-sm font-semibold text-slate-700 hover:bg-slate-200 dark:bg-slate-800 dark:text-slate-300 dark:hover:bg-slate-700">
+<span class="material-symbols-outlined text-base">download</span>
+                Download Certificate
+              </button>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+</body></html>

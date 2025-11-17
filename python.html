@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Learnify - Course Details</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#2b6cee",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#101622",
+                    },
+                    fontFamily: {
+                        "display": ["Lexend", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            font-size: 20px;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-800 dark:text-slate-200">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<!-- TopNavBar Component -->
+
+<!-- Include Navigation Bar -->
+<div id="navbar-placeholder"></div>
+
+<script>
+    // Load the navigation bar
+    fetch('navbar.html')
+        .then(response => response.text())
+        .then(data => {
+            document.getElementById('navbar-placeholder').innerHTML = data;
+        })
+        .catch(error => {
+            console.error('Error loading the navigation bar:', error);
+        });
+</script>
+
+<main class="layout-container flex h-full grow flex-col">
+<div class="container mx-auto px-4 py-8">
+<!-- Breadcrumbs Component -->
+<div class="flex flex-wrap gap-2 mb-6">
+<a class="text-slate-500 dark:text-slate-400 hover:text-primary dark:hover:text-primary text-sm font-medium leading-normal" href="#">Home</a>
+<span class="text-slate-500 dark:text-slate-400 text-sm font-medium leading-normal">/</span>
+<a class="text-slate-500 dark:text-slate-400 hover:text-primary dark:hover:text-primary text-sm font-medium leading-normal" href="#">Data Science</a>
+<span class="text-slate-500 dark:text-slate-400 text-sm font-medium leading-normal">/</span>
+<span class="text-slate-900 dark:text-white text-sm font-medium leading-normal">Python for Data Analysis</span>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+<!-- Left Column -->
+<div class="lg:col-span-2">
+<!-- HeadlineText Component -->
+<h1 class="text-slate-900 dark:text-white tracking-tight text-3xl md:text-4xl font-bold leading-tight text-left pb-2">Python for Data Analysis</h1>
+<!-- BodyText Component -->
+<p class="text-slate-600 dark:text-slate-300 text-lg font-normal leading-normal pb-6">
+                            Master Python for data analysis and visualization to unlock insights from complex datasets.
+                        </p>
+<!-- MediaPlayer Component -->
+<div class="mb-8 shadow-lg rounded-xl overflow-hidden">
+<div class="relative flex items-center justify-center bg-slate-900 bg-cover bg-center aspect-video" data-alt="Course introduction video thumbnail" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAYYXuvkQotNsFAg-njK-iCVBoC6AVE0QsbYT4oTtrbbpaAQuVR0Tphzt8nnzYjYLTe7Mc5u1Blg6WN6bG5u0jxLb-ylF65Te_ifOXSN0yga2U4FP3o1uYRMb8oxrEyjwGcRrffuTYI7AkSh-_XIojfAXWEpxuHXZELRp7E14NOAoVohW6AOOx30R_RK0_QGCqsUZVAoWU1wa6el_lSUk_ARLHaBmG1uSpyJkzevXtbCMuoADJZfkfiBPmnKFMbe2qprQN_lwHzBqg");'>
+<button class="flex shrink-0 items-center justify-center rounded-full size-16 bg-black/50 text-white backdrop-blur-sm hover:bg-primary/80 transition-colors">
+<span class="material-symbols-outlined text-4xl" style="font-size: 36px;">play_arrow</span>
+</button>
+<div class="absolute inset-x-0 bottom-0 px-4 py-3 bg-gradient-to-t from-black/50 to-transparent">
+<div class="flex items-center gap-2">
+<div class="h-1 flex-1 rounded-full bg-white/30">
+<div class="h-1 rounded-full bg-white" style="width: 25%;"></div>
+</div>
+<p class="text-white text-xs font-medium leading-normal tracking-[0.015em]">0:37 / 2:23</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Tabs Component -->
+<div class="border-b border-slate-200 dark:border-slate-700 mb-6">
+<nav aria-label="Tabs" class="flex space-x-6">
+<a class="shrink-0 border-b-2 border-primary px-1 pb-3 text-sm font-semibold text-primary" href="#">About</a>
+<a class="shrink-0 border-b-2 border-transparent px-1 pb-3 text-sm font-medium text-slate-500 dark:text-slate-400 hover:border-slate-300 dark:hover:border-slate-600 hover:text-slate-700 dark:hover:text-slate-200" href="#">Curriculum</a>
+<a class="shrink-0 border-b-2 border-transparent px-1 pb-3 text-sm font-medium text-slate-500 dark:text-slate-400 hover:border-slate-300 dark:hover:border-slate-600 hover:text-slate-700 dark:hover:text-slate-200" href="#">Reviews</a>
+<a class="shrink-0 border-b-2 border-transparent px-1 pb-3 text-sm font-medium text-slate-500 dark:text-slate-400 hover:border-slate-300 dark:hover:border-slate-600 hover:text-slate-700 dark:hover:text-slate-200" href="#">FAQ</a>
+</nav>
+</div>
+<!-- Tab Content: About -->
+<div class="space-y-6 text-slate-700 dark:text-slate-300 leading-relaxed">
+<h2 class="text-2xl font-bold text-slate-900 dark:text-white">About this course</h2>
+<p>This course is designed to take you from a beginner to a proficient data analyst using Python. You will learn the fundamentals of data manipulation with Pandas, data visualization with Matplotlib and Seaborn, and how to apply these skills to real-world datasets. No prior programming experience is required.</p>
+<h3 class="text-xl font-bold text-slate-900 dark:text-white">What you'll learn</h3>
+<ul class="grid grid-cols-1 md:grid-cols-2 gap-4 list-none p-0">
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary mt-1">check_circle</span>
+<span>Manipulate and clean data efficiently with the Pandas library.</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary mt-1">check_circle</span>
+<span>Create compelling and informative data visualizations.</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary mt-1">check_circle</span>
+<span>Understand statistical concepts for data analysis.</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary mt-1">check_circle</span>
+<span>Work with various data formats like CSV, Excel, and JSON.</span>
+</li>
+</ul>
+</div>
+</div>
+<!-- Right Column -->
+<div class="relative">
+<div class="sticky top-24 space-y-6">
+<!-- Sticky Summary Card -->
+<div class="bg-white dark:bg-slate-800 rounded-xl shadow-md border border-slate-200 dark:border-slate-700 overflow-hidden">
+<div class="p-5">
+<h3 class="text-2xl font-bold text-slate-900 dark:text-white mb-4">Start Learning Today</h3>
+<button class="w-full flex cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 bg-primary text-white gap-2 text-base font-bold leading-normal tracking-[0.015em] hover:bg-primary/90 transition-colors">Start Learning</button>
+<div class="flex items-center justify-center gap-2 mt-3">
+<button class="w-full flex cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 bg-slate-100 dark:bg-slate-700 text-slate-800 dark:text-slate-200 gap-2 text-sm font-bold leading-normal tracking-[0.015em] hover:bg-slate-200 dark:hover:bg-slate-600 transition-colors">Add to Wishlist</button>
+<button class="w-full flex cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 bg-slate-100 dark:bg-slate-700 text-slate-800 dark:text-slate-200 gap-2 text-sm font-bold leading-normal tracking-[0.015em] hover:bg-slate-200 dark:hover:bg-slate-600 transition-colors">Share</button>
+</div>
+</div>
+<div class="border-t border-slate-200 dark:border-slate-700 p-5 space-y-3">
+<div class="flex items-center gap-3 text-sm">
+<span class="material-symbols-outlined text-slate-500 dark:text-slate-400">schedule</span>
+<span class="font-medium">12 hours of video</span>
+</div>
+<div class="flex items-center gap-3 text-sm">
+<span class="material-symbols-outlined text-slate-500 dark:text-slate-400">bar_chart</span>
+<span class="font-medium">Beginner Level</span>
+</div>
+<div class="flex items-center gap-3 text-sm">
+<span class="material-symbols-outlined text-slate-500 dark:text-slate-400">language</span>
+<span class="font-medium">English</span>
+</div>
+<div class="flex items-center gap-3 text-sm">
+<span class="material-symbols-outlined text-slate-500 dark:text-slate-400">card_membership</span>
+<span class="font-medium">Certificate upon completion</span>
+</div>
+</div>
+</div>
+<!-- Instructor Profile Card -->
+<div class="bg-white dark:bg-slate-800 rounded-xl shadow-md border border-slate-200 dark:border-slate-700 p-5">
+<h3 class="text-xl font-bold text-slate-900 dark:text-white mb-4">Instructor</h3>
+<div class="flex items-start gap-4">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-12 flex-shrink-0" data-alt="Instructor Jane Doe" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDKZ9GZRv1jBKkkrwx4iMyc9xDvbo9WBTtsLUQ_7zq6UXiB6kQ7AU3U36Kf5nWs_hTPup4NAiqO3Pb19KoCAaCGMD0wjsYID0fNmqVMjO2YX1BZq5JJeFBUAtSneUGlRIXW-YB7IMKG_TP73IkiQSGWd84UpAfY3ydDsEpoQoEFO7D9YXqQqsOK-gwlKTMVOJrBIggUmyuWIMGG55c00hoHzXKlFYl4qafqoewCIBJS4xuJiuIpdwXMUPjjTk9CSZpkr6KQkPEmZno");'></div>
+<div>
+<p class="font-bold text-slate-900 dark:text-white">Jane Doe</p>
+<p class="text-sm text-slate-500 dark:text-slate-400 mb-2">Lead Data Scientist at TechCorp</p>
+<p class="text-sm text-slate-600 dark:text-slate-300">Jane has over 10 years of experience in data science and is passionate about teaching.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+</body></html>
